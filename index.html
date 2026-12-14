@@ -95,6 +95,7 @@
       position: sticky;
       top: 0;
       z-index: 40;
+      background: var(--bg);
       background: color-mix(in srgb, var(--bg) 88%, transparent);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
@@ -565,129 +566,405 @@
       color: var(--ink);
     }
 
-    /* Livestream Showcase & Commands */
+    /* Livestream Showcase (Interactive iPad Landscape) & Commands */
     .live-showcase-grid {
       display: grid;
-      grid-template-columns: 1fr 1.05fr;
+      grid-template-columns: 1fr;
       gap: 28px;
       align-items: start;
     }
 
-    .live-player {
-      background: var(--live-bg);
-      color: var(--live-ink);
-      border: 1px solid var(--live-border);
-      border-radius: var(--radius);
+    .live-ipad {
+      width: 100%;
+      max-width: 820px;
+      margin: 0 auto;
+      background: #09090B;
+      color: #FFFFFF;
+      border: 11px solid #1E1E24;
+      border-radius: 28px;
       overflow: hidden;
-      box-shadow: var(--shadow-md);
+      box-shadow: 0 22px 52px rgba(9, 9, 11, 0.34);
     }
 
-    .live-top {
+    .live-sbar {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 12px 16px;
-      background: var(--live-card);
-      border-bottom: 1px solid var(--live-border);
-      gap: 10px;
+      padding: 7px 20px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.8);
+      background: #0D0D12;
+      border-bottom: 1px solid #1F1F26;
+    }
+
+    .live-igrid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      min-height: 410px;
+    }
+
+    .live-screen {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background:
+        radial-gradient(circle at 68% 24%, rgba(225, 29, 72, 0.28), transparent 54%),
+        radial-gradient(circle at 18% 72%, rgba(59, 130, 246, 0.16), transparent 48%),
+        linear-gradient(160deg, #181820 0%, #0E0E13 100%);
+      padding: 16px;
+      border-right: 1px solid #23232B;
+    }
+
+    .live-hd {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
       flex-wrap: wrap;
+    }
+
+    .live-host {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .live-ava {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #F43F5E, #FB7185, #F59E0B);
+      padding: 2px;
+      flex-shrink: 0;
+    }
+
+    .live-ava-in {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: #18181B;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.68rem;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+
+    .live-hname {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .live-vfy {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #38BDF8;
+      color: #09090B;
+      font-size: 0.58rem;
+      font-weight: 900;
+    }
+
+    .live-hsub {
+      font-size: 0.72rem;
+      color: rgba(255, 255, 255, 0.68);
     }
 
     .live-badge-group {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
+      flex-shrink: 0;
     }
 
     .live-badge {
-      background: #E11D48;
+      background: #EF4444;
       color: #FFFFFF;
-      font-size: 0.7rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      padding: 2px 8px;
+      font-size: 0.66rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      padding: 3px 8px;
       border-radius: 4px;
-      text-transform: uppercase;
     }
 
     .live-views {
-      font-size: 0.8rem;
-      color: var(--live-muted);
+      background: rgba(0, 0, 0, 0.5);
+      color: #FFFFFF;
+      font-size: 0.72rem;
       font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 4px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
     }
 
-    .live-stage {
-      padding: 16px;
-      background: linear-gradient(135deg, #18181B 0%, #2B131E 100%);
-      border-bottom: 1px solid var(--live-border);
+    .live-cambox {
+      margin: 14px 0;
+      padding: 18px 16px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.1);
     }
 
-    .live-stage h4 {
-      font-family: var(--font-serif);
-      font-size: 1.15rem;
+    .live-rec {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.66rem;
+      letter-spacing: 0.08em;
+      color: rgba(255, 255, 255, 0.64);
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .live-rec-dot {
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #EF4444;
+      margin-right: 5px;
+      vertical-align: middle;
+    }
+
+    .live-cambox h4 {
+      font-size: 0.96rem;
+      font-weight: 700;
       margin: 0 0 6px;
       color: #FFFFFF;
     }
 
-    .live-stage p {
+    .live-cambox p {
       margin: 0;
-      font-size: 0.88rem;
-      color: #D4D4D8;
+      font-size: 0.82rem;
+      line-height: 1.55;
+      color: rgba(255, 255, 255, 0.86);
+    }
+
+    .live-sub-pill {
+      display: none;
+      margin-top: 10px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      background: rgba(0, 0, 0, 0.62);
+      border-left: 2px solid #FB7185;
+      font-size: 0.76rem;
+      color: #FFE4E6;
+    }
+
+    .live-sub-pill.show {
+      display: block;
+    }
+
+    .live-stage-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .live-btn-group {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .live-pill-btn {
+      min-height: 34px;
+      padding: 0 11px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.09);
+      color: #E4E4E7;
+      font-size: 0.74rem;
+      font-weight: 600;
+      transition: all 0.18s ease;
+    }
+
+    .live-pill-btn:hover {
+      border-color: #FB7185;
+      color: #FFFFFF;
+    }
+
+    .live-pill-btn.active {
+      background: #E11D48;
+      border-color: #FB7185;
+      color: #FFFFFF;
+    }
+
+    .live-like-btn {
+      min-height: 34px;
+      padding: 0 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(251, 113, 133, 0.45);
+      background: rgba(244, 63, 94, 0.18);
+      color: #FDA4AF;
+      font-size: 0.76rem;
+      font-weight: 700;
+      transition: transform 0.12s ease, background 0.18s ease;
+    }
+
+    .live-like-btn:active {
+      transform: scale(0.94);
+    }
+
+    .live-like-btn.liked {
+      background: #E11D48;
+      border-color: #FDA4AF;
+      color: #FFFFFF;
+    }
+
+    .live-sidebar {
+      display: flex;
+      flex-direction: column;
+      background: #0C0C10;
+    }
+
+    .live-tabs {
+      display: flex;
+      border-bottom: 1px solid #23232B;
+      background: #121218;
+    }
+
+    .live-tab {
+      flex: 1;
+      min-height: 40px;
+      border: none;
+      border-bottom: 2px solid transparent;
+      background: transparent;
+      color: #A1A1AA;
+      font-size: 0.76rem;
+      font-weight: 700;
+      transition: all 0.18s ease;
+    }
+
+    .live-tab.active {
+      color: #FFFFFF;
+      border-bottom-color: #F43F5E;
+      background: rgba(244, 63, 94, 0.08);
     }
 
     .live-cmts {
-      padding: 14px 16px;
+      flex: 1;
+      padding: 12px;
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 9px;
+      max-height: 270px;
+      overflow-y: auto;
     }
 
     .live-cmt {
-      font-size: 0.85rem;
-      padding: 8px 11px;
-      border-radius: 8px;
-      background: var(--live-card);
-      border-left: 2px solid #3F3F46;
-      line-height: 1.45;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 0.78rem;
+      line-height: 1.42;
+      color: rgba(255, 255, 255, 0.94);
     }
 
-    .live-cmt.hot {
-      border-left-color: #E11D48;
-      background: #1F1218;
+    .live-cmt-av {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.64rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-top: 1px;
     }
 
     .live-cmt-user {
       font-weight: 700;
+      color: rgba(255, 255, 255, 0.74);
+      margin-right: 5px;
+    }
+
+    .live-cmt-tag {
+      font-size: 0.58rem;
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 3px;
+      background: rgba(251, 113, 133, 0.22);
       color: #FDA4AF;
-      margin-right: 6px;
+      margin-right: 5px;
+      vertical-align: middle;
     }
 
-    .live-controls {
+    .live-pin {
+      margin: 0 12px 10px;
+      padding: 7px 10px;
+      border-radius: 9px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 0.72rem;
+      color: #F4F4F5;
       display: flex;
-      justify-content: space-between;
       align-items: center;
-      padding: 12px 16px;
-      background: var(--live-card);
-      border-top: 1px solid var(--live-border);
-      gap: 10px;
-      flex-wrap: wrap;
+      gap: 6px;
     }
 
-    .live-switch-btn {
-      min-height: 36px;
+    .live-pin-tag {
+      font-size: 0.6rem;
+      font-weight: 700;
+      background: #F43F5E;
+      color: #FFFFFF;
+      padding: 1px 6px;
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
+
+    .live-chat-form {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 12px;
+      border-top: 1px solid #23232B;
+      background: #111116;
+    }
+
+    .live-chat-input {
+      flex: 1;
+      min-width: 0;
+      padding: 7px 11px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.08);
+      color: #FFFFFF;
+      font-family: inherit;
+      font-size: 0.76rem;
+    }
+
+    .live-chat-input::placeholder {
+      color: rgba(255, 255, 255, 0.5);
+    }
+
+    .live-send-btn {
+      min-height: 32px;
       padding: 0 12px;
       border-radius: 999px;
-      border: 1px solid #3F3F46;
-      background: transparent;
-      color: #F4F4F5;
-      font-size: 0.8rem;
-      font-weight: 600;
-      transition: border-color 0.2s ease, background 0.2s ease;
+      border: none;
+      background: #E11D48;
+      color: #FFFFFF;
+      font-size: 0.74rem;
+      font-weight: 700;
     }
 
-    .live-switch-btn:hover {
-      border-color: #FB7185;
-      background: rgba(251, 113, 133, 0.14);
+    @media (max-width: 760px) {
+      .live-igrid { grid-template-columns: 1fr; }
+      .live-screen { border-right: none; border-bottom: 1px solid #23232B; }
     }
 
     /* Command List */
@@ -1104,23 +1381,53 @@
         </p>
 
         <div class="live-showcase-grid">
-          <!-- Interactive Live Preview -->
-          <div class="live-player" aria-label="Bản xem trước khung Livestream Showbiz">
-            <div class="live-top">
-              <div class="live-badge-group">
-                <span class="live-badge">LIVE</span>
-                <span class="live-views" id="liveViews">152.4K đang xem</span>
+          <!-- Interactive iPad Landscape Live Preview -->
+          <div class="live-ipad" aria-label="Bản xem trước khung Livestream Showbiz màn hình iPad tương tác">
+            <div class="live-sbar"><span>15:40 · Thứ Sáu</span><span>iPadOS · Wi-Fi · 92%</span></div>
+            <div class="live-igrid">
+              <div class="live-screen">
+                <div class="live-hd">
+                  <div class="live-host">
+                    <div class="live-ava"><div class="live-ava-in">ATZ</div></div>
+                    <div>
+                      <div class="live-hname">ATEEZ_official <span class="live-vfy">✓</span></div>
+                      <div class="live-hsub">Choi San · Đang phát trực tiếp</div>
+                    </div>
+                  </div>
+                  <div class="live-badge-group">
+                    <span class="live-badge">LIVE</span>
+                    <span class="live-views" id="liveViews">164.8K</span>
+                  </div>
+                </div>
+                <div class="live-cambox">
+                  <div class="live-rec"><span><span class="live-rec-dot"></span>ON AIR · 00:08:42</span><span>1080P · MIC ON</span></div>
+                  <h4 id="liveTitle">Hậu trường chờ ghi hình — Bật live nói chuyện 15 phút</h4>
+                  <p id="liveCam">San vừa nghiêng hẳn sang bên cạnh cười tít mắt nói một câu nhỏ xíu; phía sau, Hongjoong vội giơ tay che miệng còn Yeosang nhìn thẳng vào máy quay mặt không cảm xúc.</p>
+                  <div class="live-sub-pill" id="liveSub"></div>
+                </div>
+                <div class="live-stage-bar">
+                  <div class="live-btn-group">
+                    <button type="button" class="live-pill-btn active" id="camWideBtn">Cam Toàn Cảnh</button>
+                    <button type="button" class="live-pill-btn" id="camSanBtn">Cam Cận San</button>
+                    <button type="button" class="live-pill-btn" id="subToggleBtn">Phụ đề Mic</button>
+                    <button type="button" class="live-pill-btn" id="nextLiveBtn">Đổi cảnh live</button>
+                  </div>
+                  <button type="button" class="live-like-btn" id="liveLikeBtn">♥ 4,102,480</button>
+                </div>
               </div>
-              <span style="font-size:0.72rem;color:#FB7185;font-weight:700;letter-spacing:0.08em;">ATEEZ · SHOWBIZ LIVE</span>
-            </div>
-            <div class="live-stage">
-              <h4 id="liveTitle">Hậu trường chờ ghi hình — Bật live nói chuyện 15 phút</h4>
-              <p id="liveCam">San vừa nghiêng hẳn sang bên cạnh cười tít mắt nói một câu nhỏ xíu sát tai bạn; phía sau, Hongjoong vội giơ tay che miệng còn Yeosang nhìn thẳng vào máy quay mặt không cảm xúc.</p>
-            </div>
-            <div class="live-cmts" id="liveCmts"></div>
-            <div class="live-controls">
-              <span style="font-size:0.78rem;color:#A1A1AA;">Bình luận chỉ phản ứng với những gì lọt vào khung hình</span>
-              <button type="button" class="live-switch-btn" id="nextLiveBtn">Xem tình huống live khác</button>
+              <div class="live-sidebar">
+                <div class="live-tabs" role="tablist">
+                  <button type="button" class="live-tab active" data-ltab="all">Bình luận</button>
+                  <button type="button" class="live-tab" data-ltab="hot">Soi Hint</button>
+                  <button type="button" class="live-tab" data-ltab="cast">Trong Cam</button>
+                </div>
+                <div class="live-cmts" id="liveCmts"></div>
+                <div class="live-pin"><span class="live-pin-tag">GHIM</span><span>ATEEZ: Nghỉ giữa hiệp ghi hình — ATINY ăn chiều chưa?</span></div>
+                <form class="live-chat-form" id="liveChatForm">
+                  <input type="text" class="live-chat-input" id="liveChatInput" placeholder="Gửi thử 1 bình luận fan..." />
+                  <button type="submit" class="live-send-btn">Gửi</button>
+                </form>
+              </div>
             </div>
           </div>
 
@@ -1286,7 +1593,7 @@
           vibe: 'Điềm tĩnh, chín chắn, miễn nhiễm hoàn toàn với mọi chiêu làm nũng',
           personality: 'Em út điềm đạm và thực tế nhất nhóm. Giữa lúc mấy anh đồng niên 99z đang ồn ào trêu chọc nhau, Jongho chỉ bình thản nhấp ngụm cà phê, nhướng nhẹ một bên mày rồi thả một câu chốt hạ sắc gọn.',
           tease: 'Giữ gương mặt “tôi quen quá rồi” hoặc bất ngờ ngâm nga một đoạn nhạc nền lãng mạn đúng lúc hai người nhìn nhau.',
-          quote: '“Em ngồi đây bảy năm rồi nên miễn nhiễm rồi mọi người ạ. Anh San ơi, chai nước của anh ở bên này chứ không phải ở trên mặt người ta đâu.”'
+          quote: '“Em nhìn cảnh này từ hồi mới debut tới giờ nên miễn nhiễm rồi mọi người ạ. Anh San ơi, chai nước của anh ở bên này chứ không phải ở trên mặt người ta đâu.”'
         }
       ];
 
@@ -1539,29 +1846,114 @@ Dưới đây là toàn bộ HỒ SƠ HÀNH TRÌNH 10 mục từ phòng chat tr�
       });
       renderMember(MEMBERS[0].id);
 
-      /* === RENDER LIVESTREAM PREVIEW === */
+      /* === RENDER INTERACTIVE IPAD LIVESTREAM === */
       let liveIdx = 0;
+      let liveCamMode = 'wide';
+      let liveTabMode = 'all';
+      let liveLikes = 4102480;
       const liveViewsEl = document.getElementById('liveViews');
       const liveTitleEl = document.getElementById('liveTitle');
       const liveCamEl = document.getElementById('liveCam');
+      const liveSubEl = document.getElementById('liveSub');
       const liveCmtsEl = document.getElementById('liveCmts');
+      const camWideBtn = document.getElementById('camWideBtn');
+      const camSanBtn = document.getElementById('camSanBtn');
+      const subToggleBtn = document.getElementById('subToggleBtn');
+      const liveLikeBtn = document.getElementById('liveLikeBtn');
+      const AV_COLORS = ['#6366F1', '#0EA5E9', '#EC4899', '#F59E0B', '#10B981'];
 
-      function renderLiveScene(idx) {
-        const scene = LIVE_SCENES[idx];
-        liveViewsEl.textContent = scene.views;
-        liveTitleEl.textContent = scene.title;
-        liveCamEl.textContent = scene.cam;
-        liveCmtsEl.innerHTML = scene.comments.map(c => `
-          <div class="live-cmt ${c.hot ? 'hot' : ''}">
-            <span class="live-cmt-user">${c.user}</span>${c.text}
-          </div>
-        `).join('');
+      const SAN_CLOSEUPS = [
+        'Cận cảnh Choi San: hai lúm đồng tiền lộ rõ khi cười tít mắt, vành tai hơi ửng đỏ nhưng vẫn cố nghiêng đầu nũng nịu nhìn sang bên cạnh.',
+        'Cận cảnh Choi San: kéo mũ hoodie trùm vội lên đầu để giấu nụ cười ngượng sau pha lỡ miệng của Mingi, tay vẫn khẽ giữ vạt áo người bên cạnh.',
+        'Cận cảnh Choi San: cúi sát ống kính vẫy tay chào ATINY bằng giọng ấm ngọt, ánh mắt thi thoảng lại liếc nhanh sang góc phải khung hình.'
+      ];
+      const SUB_LINES = [
+        '[Mic thu được]: “Ơ kìa, cho dựa nhờ một xíu thôi mà cũng bị cả nhóm hùa vào bắt nạt thế này à?”',
+        '[Mic thu được]: “Mingi à, thôi đừng kể tiếp nữa… tụi mình đang bật phát trực tiếp đấy!”',
+        '[Mic thu được]: “ATINY chờ tụi mình diễn xong nhé, lát xuống sân khấu lại bật live tiếp!”'
+      ];
+
+      function renderLiveScene() {
+        const scene = LIVE_SCENES[liveIdx];
+        liveViewsEl.textContent = scene.views.replace(' đang xem', '');
+        liveTitleEl.textContent = liveCamMode === 'wide' ? scene.title : 'Fancam Cận Cảnh · Choi San';
+        liveCamEl.textContent = liveCamMode === 'wide' ? scene.cam : SAN_CLOSEUPS[liveIdx];
+        liveSubEl.textContent = SUB_LINES[liveIdx];
+
+        if (liveTabMode === 'cast') {
+          liveCmtsEl.innerHTML = `
+            <div class="live-cmt"><div class="live-cmt-av" style="background:#E11D48">S</div><div><span class="live-cmt-user">Choi San</span>Nghiêng vai sang bên cạnh, cười tít mắt lộ lúm đồng tiền.</div></div>
+            <div class="live-cmt"><div class="live-cmt-av" style="background:#6366F1">H</div><div><span class="live-cmt-user">Hongjoong &amp; Seonghwa</span>Cố giữ nhịp live nhưng khóe mắt cười bất lực.</div></div>
+            <div class="live-cmt"><div class="live-cmt-av" style="background:#0EA5E9">A</div><div><span class="live-cmt-user">Yunho · Yeosang · Mingi · Jongho</span>Thi nhau trêu chọc và bóc phốt cực duyên.</div></div>
+          `;
+          return;
+        }
+
+        const list = liveTabMode === 'hot' ? scene.comments.filter(c => c.hot) : scene.comments;
+        liveCmtsEl.innerHTML = list.map((c, i) => {
+          const letter = c.user.replace('@', '').charAt(0).toUpperCase();
+          const bg = AV_COLORS[i % AV_COLORS.length];
+          const badge = c.hot ? '<span class="live-cmt-tag">ATINY</span>' : '';
+          const safeText = c.text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+          return `
+            <div class="live-cmt">
+              <div class="live-cmt-av" style="background:${bg}">${letter}</div>
+              <div><span class="live-cmt-user">${c.user.replace('@', '')}</span>${badge}${safeText}</div>
+            </div>
+          `;
+        }).join('');
       }
 
-      renderLiveScene(liveIdx);
+      camWideBtn.addEventListener('click', () => {
+        liveCamMode = 'wide';
+        camWideBtn.classList.add('active');
+        camSanBtn.classList.remove('active');
+        renderLiveScene();
+      });
+
+      camSanBtn.addEventListener('click', () => {
+        liveCamMode = 'san';
+        camSanBtn.classList.add('active');
+        camWideBtn.classList.remove('active');
+        renderLiveScene();
+      });
+
+      subToggleBtn.addEventListener('click', () => {
+        const on = liveSubEl.classList.toggle('show');
+        subToggleBtn.classList.toggle('active', on);
+      });
+
+      liveLikeBtn.addEventListener('click', () => {
+        liveLikes += 1;
+        liveLikeBtn.classList.add('liked');
+        liveLikeBtn.textContent = '♥ ' + liveLikes.toLocaleString('en-US');
+      });
+
+      document.querySelectorAll('.live-tab').forEach(btn => {
+        btn.addEventListener('click', () => {
+          liveTabMode = btn.dataset.ltab;
+          document.querySelectorAll('.live-tab').forEach(b => b.classList.toggle('active', b === btn));
+          renderLiveScene();
+        });
+      });
+
+      document.getElementById('liveChatForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const input = document.getElementById('liveChatInput');
+        const txt = input.value.trim();
+        if (!txt) return;
+        LIVE_SCENES[liveIdx].comments.push({ user: '@ban_atiny', hot: true, text: txt });
+        input.value = '';
+        liveTabMode = 'all';
+        document.querySelectorAll('.live-tab').forEach(b => b.classList.toggle('active', b.dataset.ltab === 'all'));
+        renderLiveScene();
+        liveCmtsEl.scrollTop = liveCmtsEl.scrollHeight;
+      });
+
+      renderLiveScene();
       document.getElementById('nextLiveBtn').addEventListener('click', () => {
         liveIdx = (liveIdx + 1) % LIVE_SCENES.length;
-        renderLiveScene(liveIdx);
+        renderLiveScene();
       });
 
       /* === RENDER COMMAND LIST === */
