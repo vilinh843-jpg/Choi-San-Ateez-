@@ -1,0 +1,1656 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>After The Spotlight — Cẩm Nang Thế Giới Sống Choi San (ATEEZ)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAFAFA;
+      --surface: #FFFFFF;
+      --surface-alt: #F4F4F5;
+      --ink: #09090B;
+      --ink-secondary: #3F3F46;
+      --muted: #52525B;
+      --border: #E4E4E7;
+      --accent: #BE123C;
+      --accent-hover: #9F1239;
+      --accent-soft: #FFF1F2;
+      --accent-text: #FFFFFF;
+      --live-bg: #111115;
+      --live-card: #18181B;
+      --live-border: #27272A;
+      --live-ink: #F4F4F5;
+      --live-muted: #A1A1AA;
+      --shadow-sm: 0 1px 2px rgba(9, 9, 11, 0.04);
+      --shadow-md: 0 12px 32px rgba(9, 9, 11, 0.07);
+      --radius: 12px;
+      --font-serif: 'Playfair Display', 'Times New Roman', serif;
+      --font-sans: 'Be Vietnam Pro', 'Segoe UI', 'Roboto', 'Noto Sans', sans-serif;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0B0B0E;
+      --surface: #141419;
+      --surface-alt: #1C1C23;
+      --ink: #F4F4F5;
+      --ink-secondary: #D4D4D8;
+      --muted: #A1A1AA;
+      --border: #27272A;
+      --accent: #FB7185;
+      --accent-hover: #F43F5E;
+      --accent-soft: rgba(251, 113, 133, 0.12);
+      --accent-text: #09090B;
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+      --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.45);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: color-mix(in srgb, var(--bg) 88%, transparent);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .brand-title {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--ink-secondary);
+    }
+
+    .nav-links a {
+      padding: 6px 2px;
+      position: relative;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .theme-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 40px;
+      padding: 0 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 0.82rem;
+      font-weight: 600;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .theme-btn:hover {
+      border-color: var(--accent);
+    }
+
+    .theme-btn svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    /* Layout Container */
+    .container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    section {
+      padding: 72px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.85rem, 3.2vw, 2.55rem);
+      font-weight: 700;
+      line-height: 1.2;
+      margin: 0 0 14px;
+      letter-spacing: -0.01em;
+    }
+
+    .section-lead {
+      max-width: 680px;
+      color: var(--muted);
+      font-size: 1rem;
+      margin: 0 0 36px;
+    }
+
+    /* Hero Editorial Spread */
+    .hero {
+      padding: 76px 0 68px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 40px;
+      align-items: end;
+    }
+
+    .hero-issue {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .hero-issue span.dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: inline-block;
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.4rem, 5vw, 4rem);
+      line-height: 1.08;
+      margin: 0 0 20px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      color: var(--accent);
+    }
+
+    .hero-desc {
+      font-size: 1.05rem;
+      color: var(--ink-secondary);
+      max-width: 600px;
+      margin: 0 0 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-primary, .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 0 22px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: transform 0.15s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-text);
+      border: 1px solid var(--accent);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--ink);
+      transform: translateY(-1px);
+    }
+
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .hero-card-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .hero-meta-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .hero-meta-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px dashed var(--border);
+      font-size: 0.88rem;
+    }
+
+    .hero-meta-list li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .hero-meta-list strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .hero-meta-list span {
+      color: var(--muted);
+      text-align: right;
+    }
+
+    /* World Pillars Grid */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .pillar-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .pillar-num {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .pillar-card h3 {
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+
+    .pillar-card p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    /* Choi San Feature Spread */
+    .san-feature {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      margin-bottom: 36px;
+      box-shadow: var(--shadow-md);
+      display: grid;
+      grid-template-columns: 1fr 1.25fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .san-badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .pill {
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .pill-neutral {
+      background: var(--surface-alt);
+      color: var(--ink-secondary);
+    }
+
+    .san-name {
+      font-family: var(--font-serif);
+      font-size: 2.1rem;
+      margin: 0 0 6px;
+      line-height: 1.15;
+    }
+
+    .san-sub {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin: 0 0 18px;
+    }
+
+    .san-quote {
+      border-left: 3px solid var(--accent);
+      padding: 10px 16px;
+      margin: 0;
+      background: var(--surface-alt);
+      border-radius: 0 8px 8px 0;
+      font-style: italic;
+      font-size: 0.94rem;
+      color: var(--ink-secondary);
+    }
+
+    .trait-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .trait-box {
+      padding: 16px;
+      border-radius: 10px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+    }
+
+    .trait-box h4 {
+      margin: 0 0 6px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .trait-box p {
+      margin: 0;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    /* 6 ATEEZ Members Interactive Tabs */
+    .member-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .member-tab {
+      min-height: 42px;
+      padding: 0 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-secondary);
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    .member-tab:hover {
+      border-color: var(--accent);
+      color: var(--ink);
+    }
+
+    .member-tab.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-text);
+    }
+
+    .member-detail {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .member-detail h3 {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      margin: 0 0 4px;
+    }
+
+    .member-role {
+      font-size: 0.84rem;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .member-block-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 6px;
+    }
+
+    .member-text {
+      margin: 0 0 16px;
+      font-size: 0.93rem;
+      color: var(--ink-secondary);
+    }
+
+    .member-quote {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 8px;
+      padding: 14px 16px;
+      font-size: 0.9rem;
+      font-style: italic;
+      color: var(--ink);
+    }
+
+    /* Livestream Showcase & Commands */
+    .live-showcase-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.05fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .live-player {
+      background: var(--live-bg);
+      color: var(--live-ink);
+      border: 1px solid var(--live-border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+    }
+
+    .live-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 16px;
+      background: var(--live-card);
+      border-bottom: 1px solid var(--live-border);
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .live-badge-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .live-badge {
+      background: #E11D48;
+      color: #FFFFFF;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 2px 8px;
+      border-radius: 4px;
+      text-transform: uppercase;
+    }
+
+    .live-views {
+      font-size: 0.8rem;
+      color: var(--live-muted);
+      font-weight: 600;
+    }
+
+    .live-stage {
+      padding: 16px;
+      background: linear-gradient(135deg, #18181B 0%, #2B131E 100%);
+      border-bottom: 1px solid var(--live-border);
+    }
+
+    .live-stage h4 {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      margin: 0 0 6px;
+      color: #FFFFFF;
+    }
+
+    .live-stage p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: #D4D4D8;
+    }
+
+    .live-cmts {
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .live-cmt {
+      font-size: 0.85rem;
+      padding: 8px 11px;
+      border-radius: 8px;
+      background: var(--live-card);
+      border-left: 2px solid #3F3F46;
+      line-height: 1.45;
+    }
+
+    .live-cmt.hot {
+      border-left-color: #E11D48;
+      background: #1F1218;
+    }
+
+    .live-cmt-user {
+      font-weight: 700;
+      color: #FDA4AF;
+      margin-right: 6px;
+    }
+
+    .live-controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 16px;
+      background: var(--live-card);
+      border-top: 1px solid var(--live-border);
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .live-switch-btn {
+      min-height: 36px;
+      padding: 0 12px;
+      border-radius: 999px;
+      border: 1px solid #3F3F46;
+      background: transparent;
+      color: #F4F4F5;
+      font-size: 0.8rem;
+      font-weight: 600;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .live-switch-btn:hover {
+      border-color: #FB7185;
+      background: rgba(251, 113, 133, 0.14);
+    }
+
+    /* Command List */
+    .cmd-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .cmd-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      padding: 14px 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    .cmd-code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 8px;
+      border-radius: 6px;
+      display: inline-block;
+      margin-bottom: 4px;
+    }
+
+    .cmd-desc {
+      margin: 0;
+      font-size: 0.87rem;
+      color: var(--muted);
+    }
+
+    .copy-mini {
+      min-height: 36px;
+      min-width: 76px;
+      padding: 0 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--ink);
+      font-size: 0.78rem;
+      font-weight: 600;
+      flex-shrink: 0;
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .copy-mini:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Profile & Free Plot Builder */
+    .builder-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .form-card, .preview-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .field {
+      margin-bottom: 16px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--ink);
+    }
+
+    .field-hint {
+      display: block;
+      font-size: 0.76rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .field input, .field textarea {
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.9rem;
+      line-height: 1.5;
+      transition: border-color 0.2s ease;
+    }
+
+    .field input:focus, .field textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    .field textarea {
+      min-height: 84px;
+      resize: vertical;
+    }
+
+    .preview-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.84rem;
+      line-height: 1.65;
+      white-space: pre-wrap;
+      word-break: break-word;
+      color: var(--ink);
+      max-height: 440px;
+      overflow-y: auto;
+      margin-bottom: 16px;
+    }
+
+    .preview-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    /* Chuyen Sinh Hub */
+    .cs-tabs {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    .cs-tab {
+      min-height: 44px;
+      padding: 0 18px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-secondary);
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    .cs-tab.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-text);
+    }
+
+    .cs-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .cs-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+
+    .cs-header h3 {
+      margin: 0;
+      font-size: 1.05rem;
+    }
+
+    .cs-pre {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.82rem;
+      line-height: 1.6;
+      white-space: pre-wrap;
+      max-height: 360px;
+      overflow-y: auto;
+      color: var(--ink);
+      margin: 0;
+    }
+
+    /* Footer */
+    footer {
+      padding: 36px 0 48px;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 60;
+      background: var(--ink);
+      color: var(--bg);
+      padding: 12px 18px;
+      border-radius: 10px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-md);
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero-grid,
+      .san-feature,
+      .member-detail,
+      .live-showcase-grid,
+      .builder-grid {
+        grid-template-columns: 1fr;
+      }
+      .pillars-grid {
+        grid-template-columns: 1fr;
+      }
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 600px) {
+      section { padding: 52px 0; }
+      .hero { padding: 48px 0 44px; }
+      .san-feature, .member-detail, .form-card, .preview-card { padding: 20px; }
+      .trait-grid, .form-row { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-title">After The Spotlight</span>
+        <span class="brand-sub">Choi San · ATEEZ Living World</span>
+      </a>
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a href="#world">Thế Giới</a>
+        <a href="#cast">Choi San &amp; ATEEZ</a>
+        <a href="#livestream">Livestream &amp; Lệnh</a>
+        <a href="#builder">Tạo Hồ Sơ &amp; Plot</a>
+        <a href="#chuyensinh">Chuyển Sinh</a>
+      </nav>
+      <button type="button" class="theme-btn" id="themeToggle" aria-label="Chuyển đổi giao diện sáng và tối">
+        <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+        <span id="themeLabel">Chế độ tối</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-issue">
+            <span>Cẩm Nang Người Chơi</span>
+            <span class="dot" aria-hidden="true"></span>
+            <span>Seoul · Showbiz Living World</span>
+          </div>
+          <h1>Giữa ánh đèn sân khấu và những phút <em>đời thường</em> bên Choi San.</h1>
+          <p class="hero-desc">
+            Một thế giới sống mở hoàn toàn xoay quanh <strong>Choi San</strong> cùng 6 thành viên ATEEZ và nhịp sống showbiz Seoul. Bạn tự do quyết định mình là ai — dù là nhập vai Jung Wooyoung để thả hint khắp sóng truyền hình hay viết nên một nhân vật và cốt truyện hoàn toàn mới.
+          </p>
+          <div class="hero-actions">
+            <a href="#builder" class="btn-primary">Tạo Hồ Sơ &amp; Plot Tự Do</a>
+            <a href="#cast" class="btn-secondary">Xem Hồ Sơ Choi San &amp; ATEEZ</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Thông tin tổng quan thế giới">
+          <div class="hero-card-label">Hồ Sơ Thế Giới</div>
+          <ul class="hero-meta-list">
+            <li><strong>Thể loại</strong><span>Living World · Thuần Tự Sự</span></li>
+            <li><strong>Nhân vật cố định</strong><span>Choi San (ATEEZ)</span></li>
+            <li><strong>Dàn đồng hành</strong><span>6 thành viên ATEEZ + NPC Showbiz</span></li>
+            <li><strong>Quyền người chơi</strong><span>Tự do vai diễn, tuổi &amp; cốt truyện</span></li>
+            <li><strong>Cảnh thân mật</strong><span>Mặc định bật (18+) · Tùy chỉnh linh hoạt</span></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- World Overview -->
+    <section id="world">
+      <div class="container">
+        <div class="eyebrow">01 · Nhịp Sống Thế Giới</div>
+        <h2 class="section-title">Thế giới tự vận động — không ép kịch bản, không điểm số</h2>
+        <p class="section-lead">
+          Không có thanh máu hay xúc xắc làm ngắt mạch cảm xúc. Mọi thứ chảy tự nhiên theo nhịp sống thật của một nhóm nhạc K-pop đang ở đỉnh cao: phòng tập KQ Entertainment, đài truyền hình, ký túc xá, livestream rộn ràng bình luận fan và những con người showbiz xuất hiện ngẫu nhiên quanh bạn.
+        </p>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-num">01</div>
+            <h3>Tự do tuyệt đối cho người chơi</h3>
+            <p>Không đặt sẵn nhân vật mẫu, không giới hạn tuổi tác và không áp đặt cốt truyện. Bạn tự viết mối quan hệ và cảnh mở màn theo đúng trí tưởng tượng của riêng mình.</p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-num">02</div>
+            <h3>Showbiz sống động &amp; NPC ngẫu nhiên</h3>
+            <p>Bên cạnh 6 thành viên ATEEZ luôn có lịch trình riêng, câu chuyện tự nhiên đan xen anh quản lý, chị stylist tinh mắt, PD show tạp kỹ, phóng viên và cộng đồng ATINY.</p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-num">03</div>
+            <h3>Cảnh thân mật tự xoay theo cốt truyện</h3>
+            <p>Chế độ thân mật mặc định bật ở mức Trung (18+) với nhịp độ chậm rãi từng bước, giữ nguyên nét ấm áp và chân thật của Choi San — bạn luôn có thể chỉnh sang Nhẹ, Nặng hoặc Tắt bất cứ lúc nào.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cast Section -->
+    <section id="cast">
+      <div class="container">
+        <div class="eyebrow">02 · Chân Dung Nhân Vật</div>
+        <h2 class="section-title">Choi San &amp; 6 thành viên ATEEZ</h2>
+        <p class="section-lead">
+          Vai trò <strong>Jung Wooyoung</strong> được giữ trống hoàn toàn để bạn có thể tự mình nhập vai nếu muốn — hoặc tự tạo một nhân vật hoàn toàn khác mà không bao giờ bị xung đột vai diễn.
+        </p>
+
+        <!-- Featured Choi San -->
+        <article class="san-feature">
+          <div>
+            <div class="san-badge-row">
+              <span class="pill">Nhân Vật Trung Tâm</span>
+              <span class="pill pill-neutral">ATEEZ · 10/07/1999</span>
+              <span class="pill pill-neutral">Namhae</span>
+            </div>
+            <h3 class="san-name">Choi San</h3>
+            <p class="san-sub">Bùng nổ dưới ánh đèn sân khấu · Hiền lành &amp; lầy lội thân mật sau cánh cửa hậu trường</p>
+            <blockquote class="san-quote">
+              “Ơ kìa, sao lại quay mặt đi rồi? Lại đây ngồi cạnh anh đi mà… chỗ này ấm hơn nhiều, với lại nhìn anh một chút đi chứ.”
+            </blockquote>
+          </div>
+
+          <div class="trait-grid">
+            <div class="trait-box">
+              <h4>Hiền lành &amp; tinh tế</h4>
+              <p>Lễ phép với tất cả mọi người, cực kỳ nhạy cảm với tâm trạng của người bên cạnh — luôn nhớ ai chưa ăn tối, ai đang lạnh tay và cười cong tít mắt lộ hai lúm đồng tiền sâu hoắm.</p>
+            </div>
+            <div class="trait-box">
+              <h4>“Khùng” thân mật &amp; hay nói lời cute</h4>
+              <p>Khi ở cạnh người thân thiết, anh vứt sạch vẻ lạnh lùng sân khấu: dính người, thích khoác vai dựa cằm, làm mặt xấu chọc cười và nói mấy câu nũng nịu ngọt xớt giọng kéo dài cực tự nhiên.</p>
+            </div>
+            <div class="trait-box">
+              <h4>Thả hint trên sóng truyền hình</h4>
+              <p>Rất hay vô tư (hoặc cố tình) nhìn chằm chằm, khen ngọt trước micro hay chạm tay dưới bàn ghi hình rồi cười ngây thơ — khiến các thành viên bên cạnh chỉ biết lắc đầu cười ồ.</p>
+            </div>
+            <div class="trait-box">
+              <h4>Sâu sắc khi riêng tư</h4>
+              <p>Giàu tự trọng nghề nghiệp, hay suy nghĩ nhiều sau những buổi tập dài, nhưng khi cánh cửa phòng khép lại luôn mang đến cảm giác ấm áp, chân thành và đầy sức hút.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6 ATEEZ Members -->
+        <div class="eyebrow" style="margin-top: 8px;">Dàn Đồng Hành ATEEZ (6 Thành Viên)</div>
+        <div class="member-tabs" id="memberTabs" role="tablist" aria-label="Chọn thành viên ATEEZ"></div>
+        <div class="member-detail" id="memberDetail" role="tabpanel" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Livestream & Commands -->
+    <section id="livestream">
+      <div class="container">
+        <div class="eyebrow">03 · Trải Nghiệm Showbiz &amp; Bảng Lệnh</div>
+        <h2 class="section-title">Khung Livestream bình luận fan &amp; lệnh tiện ích</h2>
+        <p class="section-lead">
+          Bất cứ lúc nào đang quay show hoặc phát trực tiếp, bạn có thể gõ <code>/livestreamshowbiz</code> để mở ngay khung phát sóng với hàng loạt bình luận fan ATINY soi hint và phản ứng theo đúng những gì đang diễn ra trước ống kính.
+        </p>
+
+        <div class="live-showcase-grid">
+          <!-- Interactive Live Preview -->
+          <div class="live-player" aria-label="Bản xem trước khung Livestream Showbiz">
+            <div class="live-top">
+              <div class="live-badge-group">
+                <span class="live-badge">LIVE</span>
+                <span class="live-views" id="liveViews">152.4K đang xem</span>
+              </div>
+              <span style="font-size:0.72rem;color:#FB7185;font-weight:700;letter-spacing:0.08em;">ATEEZ · SHOWBIZ LIVE</span>
+            </div>
+            <div class="live-stage">
+              <h4 id="liveTitle">Hậu trường chờ ghi hình — Bật live nói chuyện 15 phút</h4>
+              <p id="liveCam">San vừa nghiêng hẳn sang bên cạnh cười tít mắt nói một câu nhỏ xíu sát tai bạn; phía sau, Hongjoong vội giơ tay che miệng còn Yeosang nhìn thẳng vào máy quay mặt không cảm xúc.</p>
+            </div>
+            <div class="live-cmts" id="liveCmts"></div>
+            <div class="live-controls">
+              <span style="font-size:0.78rem;color:#A1A1AA;">Bình luận chỉ phản ứng với những gì lọt vào khung hình</span>
+              <button type="button" class="live-switch-btn" id="nextLiveBtn">Xem tình huống live khác</button>
+            </div>
+          </div>
+
+          <!-- Commands Reference -->
+          <div class="cmd-list" id="cmdList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Profile & Free Plot Builder -->
+    <section id="builder">
+      <div class="container">
+        <div class="eyebrow">04 · Khởi Tạo Nhân Vật</div>
+        <h2 class="section-title">Tạo Hồ Sơ &amp; Plot Tự Do (Sao chép 1 chạm)</h2>
+        <p class="section-lead">
+          Điền thông tin theo đúng ý bạn — mục <strong>Tuổi</strong> có thể để trống hoàn toàn, và mục <strong>Cốt truyện (Plot)</strong> thuộc quyền sáng tạo 100% của bạn. Điền xong bấm sao chép và dán làm tin nhắn đầu tiên để bắt đầu!
+        </p>
+
+        <div class="builder-grid">
+          <form class="form-card" id="profileForm" autocomplete="off">
+            <div class="form-row">
+              <div class="field">
+                <label for="fName">Tên nhân vật</label>
+                <input type="text" id="fName" placeholder="Nhập tên nhân vật của bạn..." />
+              </div>
+              <div class="field">
+                <label for="fAge">Tuổi (không bắt buộc)</label>
+                <input type="text" id="fAge" placeholder="Tự do điền hoặc để trống" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="fRole">Vai trò / Nghề nghiệp</label>
+              <input type="text" id="fRole" placeholder="Tự do lựa chọn theo ý muốn của bạn..." />
+            </div>
+
+            <div class="field">
+              <label for="fAppearance">Ngoại hình &amp; Phong cách</label>
+              <textarea id="fAppearance" placeholder="Mô tả dáng vẻ, gu ăn mặc hoặc điểm nhận diện..."></textarea>
+            </div>
+
+            <div class="field">
+              <label for="fPersonality">Tính cách &amp; Thói quen nổi bật</label>
+              <textarea id="fPersonality" placeholder="Cách nói chuyện, tính khí, thói quen nhỏ..."></textarea>
+            </div>
+
+            <div class="field">
+              <label for="fRelation">Mối quan hệ với Choi San &amp; ATEEZ</label>
+              <input type="text" id="fRelation" placeholder="Hai người quen biết hay gắn bó với nhau thế nào?" />
+            </div>
+
+            <div class="field">
+              <label for="fPlot">Cốt truyện (Plot) &amp; Bối cảnh mở màn</label>
+              <textarea id="fPlot" style="min-height: 112px;" placeholder="Tự do viết hoàn cảnh, thời điểm và khoảnh khắc bạn muốn câu chuyện bắt đầu..."></textarea>
+              <span class="field-hint">Câu chuyện sẽ mở màn chính xác tại bối cảnh bạn viết ở đây.</span>
+            </div>
+
+            <div class="field" style="margin-bottom:0;">
+              <label for="fSecret">Bí mật riêng (tùy chọn)</label>
+              <input type="text" id="fSecret" placeholder="Điều mà Choi San và mọi người chưa tự biết (nếu có)..." />
+            </div>
+          </form>
+
+          <div class="preview-card">
+            <div class="eyebrow" style="margin-bottom: 10px;">Bản xem trước tin nhắn mở đầu</div>
+            <div class="preview-box" id="profilePreview"></div>
+            <div class="preview-actions">
+              <button type="button" class="btn-primary" id="copyProfileBtn">Sao chép Hồ Sơ &amp; Plot</button>
+              <button type="button" class="btn-secondary" id="resetProfileBtn">Xóa trắng form</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chuyen Sinh Hub -->
+    <section id="chuyensinh">
+      <div class="container">
+        <div class="eyebrow">05 · Lưu Hành Trình Dài</div>
+        <h2 class="section-title">Trung Tâm Chuyển Sinh Phòng Chat</h2>
+        <p class="section-lead">
+          Khi cuộc trò chuyện đã dài (50–100+ lượt), dùng 2 bước dưới đây để mang trọn vẹn cốt truyện gốc, kỷ niệm với Choi San, 6 thành viên ATEEZ và đúng khoảnh khắc đang dang dở sang phòng chat mới thật mượt mà.
+        </p>
+
+        <div class="cs-tabs" role="tablist">
+          <button type="button" class="cs-tab active" data-cs="part1" role="tab" aria-selected="true">Bước 1 · Xuất Hồ Sơ (Phòng Chat Cũ)</button>
+          <button type="button" class="cs-tab" data-cs="part2" role="tab" aria-selected="false">Bước 2 · Nạp Hồ Sơ (Phòng Chat Mới)</button>
+        </div>
+
+        <div class="cs-card">
+          <div class="cs-header">
+            <h3 id="csTitle">Bước 1: Dán vào cuối phòng chat cũ để tổng kết 10 mục</h3>
+            <button type="button" class="btn-primary" id="copyCsBtn" style="min-height:40px;padding:0 18px;font-size:0.84rem;">Sao chép đoạn này</button>
+          </div>
+          <pre class="cs-pre" id="csContent"></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span><strong>After The Spotlight</strong> — Cẩm nang thế giới sống Choi San (ATEEZ)</span>
+      <span>Thiết kế tối giản · Hỗ trợ chế độ Sáng / Tối · Tự do sáng tạo cốt truyện</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      /* === DATA === */
+      const MEMBERS = [
+        {
+          id: 'hongjoong',
+          name: 'Kim Hongjoong',
+          role: 'Đội trưởng · Producer · Sinh 1998',
+          vibe: 'Sắc bén, tận tâm, chuyên “thu dọn tàn cuộc” đầy bất lực trên sóng',
+          personality: 'Người đội trưởng giàu nhiệt huyết và giỏi kiểm soát nhịp trường quay nhất nhóm. Nghiêm túc khi ngồi trong phòng thu nhưng ngoài đời cực kỳ cưng chiều các thành viên, đặc biệt hay cười bất lực mỗi khi Choi San bắt đầu “lên cơn” lầy lội dính người ngay trước ống kính.',
+          tease: 'Thường vừa day nhẹ ấn đường vừa vỗ tay nhắc khéo trên sóng — nhưng đôi lúc chính anh lại là người cố tình xoay góc máy quay nhẹ sang phía hai người cho fan xem trọn vẹn.',
+          quote: '“Nào nào, camera đang quay bên này nhé hai ông tướng ơi… ATINY đừng để ý góc bên phải màn hình, bọn họ ngày nào chẳng vậy.”'
+        },
+        {
+          id: 'seonghwa',
+          name: 'Park Seonghwa',
+          role: 'Anh cả · Vocalist · Sinh 1998',
+          vibe: 'Dịu dàng, chu đáo, hay cười hiền rồi bóc phốt cực trúng tim đen',
+          personality: 'Anh cả ấm áp, ngăn nắp và chăm sóc từng người như người nhà. Bề ngoài dịu dàng điềm đạm là thế, nhưng Seonghwa có khiếu hài hước cực duyên — rất biết cách thả một câu bóc phốt nhẹ nhàng khiến San chỉ biết cười ngượng gãi gáy.',
+          tease: 'Hay mỉm cười hiền dịu che miệng rồi thản nhiên kể thêm chuyện hậu trường ký túc xá, hoặc liếc nhìn San bằng ánh mắt “anh biết thừa nhé”.',
+          quote: '“San à, em có chắc là nãy giờ em đang nhìn ống kính không đấy? Mọi người ơi, ở ký túc xá cậu ấy còn dính hơn thế này gấp mười lần luôn ấy.”'
+        },
+        {
+          id: 'yunho',
+          name: 'Jeong Yunho',
+          role: 'Main Dancer · Đồng niên 99z · Sinh 1999',
+          vibe: 'Năng lượng Golden Retriever, khoái vỗ tay cười rộ và nhại giọng cute của San',
+          personality: 'Cây năng lượng tích cực cao kều luôn làm sáng bừng cả phòng tập lẫn trường quay. Đồng niên cực thân với San nên mỗi khi thấy San buột miệng nói mấy lời sến sẩm hay nũng nịu là Yunho lập tức vào vai hoạt náo viên chọc ghẹo.',
+          tease: 'Vỗ tay cười sang sảng, lặp lại nguyên văn giọng nói cute của San rồi quay sang hỏi cả nhóm có nên ra ngoài cho hai người quay riêng không.',
+          quote: '“Ối giời ơi mọi người nghe giọng Choi San vừa nãy chưa?! Nổi hết cả da gà luôn rồi này — thôi tụi này đi ra ngoài cho hai người tự nhiên nhé?”'
+        },
+        {
+          id: 'yeosang',
+          name: 'Kang Yeosang',
+          role: 'Visual · Đồng niên 99z · Sinh 1999',
+          vibe: 'Bậc thầy tấu hài mặt lạnh — một câu tỉnh bơ làm cả phòng nổ tung',
+          personality: 'Trầm lắng, hiền lành và đôi lúc hơi ngơ ngác đáng yêu, nhưng lại sở hữu lực sát thương tấu hài mặt lạnh đỉnh cao nhất ATEEZ. Không cần ồn ào, chỉ cần giữ gương mặt nghiêm túc nhất thế giới rồi xác nhận sự thật phũ phàng.',
+          tease: 'Đọc bình luận fan đang la hét trên màn hình, chớp mắt chậm rãi rồi gật đầu nghiêm túc đổ thêm dầu vào lửa.',
+          quote: '“ATINY đừng bất ngờ quá, năm phút trước ở phòng chờ cậu ấy còn dính hơn thế này nữa cơ. San à, lúm đồng tiền của cậu sắp rơi xuống bàn rồi kìa.”'
+        },
+        {
+          id: 'mingi',
+          name: 'Song Mingi',
+          role: 'Main Rapper · Đồng niên 99z · Sinh 1999',
+          vibe: 'Ồn ào, thật thà, dễ giật mình và hay vô tình lỡ miệng tiết lộ chuyện hậu trường',
+          personality: 'Sôi nổi, biểu cảm sinh động và cực dễ bị cuốn vào không khí vui nhộn. Trên show tạp kỹ hay livestream, Mingi hay phản ứng phóng đại đầy kịch tính mỗi khi thấy San thả hint hoặc vô tình kể tuột chuyện ở ký túc xá rồi tự bịt miệng cười phá lên.',
+          tease: 'La lên hỏi PD xem cảnh này có được phát sóng không, vỗ đùi cười lớn rồi quay sang đập tay với Yunho.',
+          quote: '“Ê khoan!! Cái cảnh này có được lên sóng không đó PD-nim?! Hôm qua ở ký túc xá cậu ấy cũng nói y chang câu đó luôn… à chết, quên mất đang live!”'
+        },
+        {
+          id: 'jongho',
+          name: 'Choi Jongho',
+          role: 'Main Vocalist · Em út · Sinh 2000',
+          vibe: 'Điềm tĩnh, chín chắn, miễn nhiễm hoàn toàn với mọi chiêu làm nũng',
+          personality: 'Em út điềm đạm và thực tế nhất nhóm. Giữa lúc mấy anh đồng niên 99z đang ồn ào trêu chọc nhau, Jongho chỉ bình thản nhấp ngụm cà phê, nhướng nhẹ một bên mày rồi thả một câu chốt hạ sắc gọn.',
+          tease: 'Giữ gương mặt “tôi quen quá rồi” hoặc bất ngờ ngâm nga một đoạn nhạc nền lãng mạn đúng lúc hai người nhìn nhau.',
+          quote: '“Em ngồi đây bảy năm rồi nên miễn nhiễm rồi mọi người ạ. Anh San ơi, chai nước của anh ở bên này chứ không phải ở trên mặt người ta đâu.”'
+        }
+      ];
+
+      const LIVE_SCENES = [
+        {
+          views: '152.4K đang xem',
+          title: 'Hậu trường chờ ghi hình — Bật live nói chuyện 15 phút',
+          cam: 'San vừa nghiêng hẳn sang bên cạnh cười tít mắt nói một câu nhỏ xíu; phía sau, Hongjoong vội giơ tay che miệng còn Yeosang nhìn thẳng vào máy quay mặt không cảm xúc.',
+          comments: [
+            { user: '@atiny_seoul99', hot: true, text: 'KHOAN ĐÃ!! Mọi người có thấy ánh mắt San vừa nhìn sang bên cạnh xong cười tít mắt không?!' },
+            { user: '@captain_hj', hot: false, text: 'Anh Hongjoong đằng sau đang cố giữ bình tĩnh nhìn buồn cười xỉu hahahaha' },
+            { user: '@yeosang_fact', hot: true, text: 'Yeosang sắp mở miệng thả một câu chí mạng nữa kìa nhìn mặt ảnh đi!!' },
+            { user: '@san_dimples', hot: false, text: 'Trời ơi giọng San lúc nói mấy câu cute nghe muốn tan chảy luôn á' },
+            { user: '@kpop_clipper', hot: false, text: 'Đoạn này chắc chắn 5 phút nữa leo top xu hướng luôn nha' }
+          ]
+        },
+        {
+          views: '219.8K đang xem',
+          title: 'Ăn đêm sau giờ tập nhảy tại tòa nhà KQ',
+          cam: 'Mingi vừa vô tình lỡ miệng nhắc chuyện tối qua rồi tự giật mình bịt miệng; Yunho vỗ bàn cười ngất còn San lập tức kéo mũ hoodie trùm lên che vành tai đỏ ửng.',
+          comments: [
+            { user: '@mingi_loud', hot: true, text: 'SONG MINGI ĐỪNG DỪNG LẠI!! Kể tiếp chuyện tối qua đi anh ơi!!' },
+            { user: '@two_towers99', hot: false, text: 'Yunho cười muốn rớt khỏi ghế luôn rồi kìa hahahaha' },
+            { user: '@tiny_night', hot: true, text: 'Ôi kìa vành tai Choi San đỏ lựng luôn rồi phải kéo mũ hoodie che gấp!!' },
+            { user: '@jongho_apple', hot: false, text: 'Jongho vẫn ngồi ăn gà bình thản như không có chuyện gì xảy ra đỉnh thật' },
+            { user: '@seonghwa_warm', hot: false, text: 'Seonghwa cười hiền dịu nhưng câu vừa nãy đúng kiểu bóc phốt ngầm luôn á' }
+          ]
+        },
+        {
+          views: '184.1K đang xem',
+          title: 'Livestream nhanh trong phòng chờ trước giờ lên sân khấu',
+          cam: 'Đèn báo hiệu sắp tới giờ tổng duyệt nhấp nháy; San tranh thủ cúi sát ống kính vẫy tay chào ATINY nhưng tay còn lại vẫn khẽ kéo tay áo người đứng cạnh.',
+          comments: [
+            { user: '@atiny_global', hot: false, text: 'Chúc ATEEZ diễn thật bùng nổ nha!! Nhớ uống đủ nước đó!!' },
+            { user: '@eagle_eye99', hot: true, text: 'Ủa khoan góc dưới màn hình ai đang nắm tay áo ai không chịu buông kìa?!' },
+            { user: '@shiber_club', hot: false, text: 'Lúc nãy tổng duyệt ngầu như quái vật sân khấu mà tắt nhạc cái dính người liền' },
+            { user: '@seoul_dispatch', hot: true, text: 'Cái hint này rõ tới mức không cần kính lúp cũng thấy luôn trời ơi!!' }
+          ]
+        }
+      ];
+
+      const COMMANDS = [
+        { cmd: '/livestreamshowbiz', desc: 'Mở khung Livestream Showbiz có số mắt xem và luồng bình luận fan ATINY soi hint theo đúng cảnh trước ống kính (dùng nhanh: /live).' },
+        { cmd: '/sns', desc: 'Xem bài đăng mạng xã hội, từ khóa hot và bình luận cư dân mạng bàn tán về khoảnh khắc vừa lên sóng.' },
+        { cmd: '/chat', desc: 'Mở khung tin nhắn điện thoại riêng với Choi San hoặc nhóm chat lầy lội của ATEEZ.' },
+        { cmd: '/schedule', desc: 'Xem lịch trình tuần của nhóm: tập nhảy KQ, ghi hình show, livestream, fansign, tour và ngày nghỉ.' },
+        { cmd: '/status', desc: 'Xem tóm tắt trạng thái mối quan hệ hiện tại, dư luận và những gì 6 thành viên ATEEZ đang biết.' },
+        { cmd: '/nsfw trung', desc: 'Chỉnh mức cảnh thân mật bất cứ lúc nào: /nsfw nhẹ (16+) · /nsfw trung (18+ mặc định) · /nsfw nặng (21+) · /nsfw off.' },
+        { cmd: '/tone tự nhiên', desc: 'Đổi không khí câu chuyện: /tone tự nhiên · /tone hài · /tone sâu lắng.' },
+        { cmd: '/length 2', desc: 'Chỉnh độ dài mỗi lượt: 1 (Gọn nhanh) · 2 (Chuẩn mặc định) · 3 (Đại cảnh đông người).' },
+        { cmd: '/tua tối nay', desc: 'Tua nhanh tới thời điểm hoặc lịch trình tiếp theo bạn muốn.' }
+      ];
+
+      const CHUYEN_SINH = {
+        part1: {
+          title: 'Bước 1: Dán vào cuối phòng chat cũ để tổng kết 10 mục',
+          text: `(LỆNH CHUYỂN SINH — TỔNG KẾT TOÀN BỘ HÀNH TRÌNH ĐỂ SANG PHÒNG CHAT MỚI)
+
+Hãy DỪNG CÂU CHUYỆN NGAY TẠI ĐÂY.
+- KHÔNG viết tiếp cảnh hay đẩy cốt truyện thêm.
+- Trình bày 100% bằng văn bản thuần, đề mục và gạch đầu dòng rõ ràng để tôi dễ đọc, kiểm tra và chỉnh sửa trước khi mang sang phòng chat mới.
+- KHÔNG tóm tắt qua loa, KHÔNG gộp chung đại khái và KHÔNG bịa thêm chi tiết chưa từng xảy ra. Nếu có chi tiết nào không nhớ chắc, ghi thẳng [Chưa rõ - cần người chơi bổ sung].
+
+Hãy xuất bản HỒ SƠ HÀNH TRÌNH thật đầy đủ và chính xác theo đúng 10 MỤC sau:
+
+====================================================================
+I. MỐC THỜI GIAN, LỊCH TRÌNH & VỊ TRÍ HIỆN TẠI
+====================================================================
+- Số lượt hiện tại:
+- Thứ / Ngày / Mùa & Khung giờ cụ thể (hh:mm):
+- Vị trí chính xác (tòa nhà KQ, phòng chờ đài truyền hình, ký túc xá, khách sạn tour, quán ăn Seoul...):
+- Trạng thái không gian (đang riêng tư, có staff/thành viên xung quanh, đang ghi hình hay đang livestream):
+- Ánh sáng, thời tiết, âm thanh nền hiện tại:
+
+====================================================================
+II. HỒ SƠ NHÂN VẬT NGƯỜI CHƠI & CỐT TRUYỆN GỐC
+====================================================================
+- Tên nhân vật, Tuổi (giữ nguyên đúng như đã khai báo hoặc để trống), Vai trò / Nghề nghiệp:
+- Ngoại hình, trang phục hiện tại, dấu vết vật lý hoặc trạng thái sức khỏe (nếu có):
+- Tính cách, thói quen nổi bật & mối quan hệ hiện tại với Choi San và ATEEZ:
+- Cốt truyện (Plot) gốc mà người chơi đã thiết lập ngay từ đầu:
+- Bí mật riêng của nhân vật người chơi (những điều chưa ai biết):
+
+====================================================================
+III. BIÊN NIÊN SỬ HÀNH TRÌNH (THEO TRÌNH TỰ THỜI GIAN)
+====================================================================
+Chia hành trình từ lúc bắt đầu đến hiện tại thành từng CHẶNG rõ ràng (không nén nhiều chục lượt thành 1 câu):
+- Các sự kiện showbiz, buổi ghi hình, livestream, concert hoặc khoảnh khắc đời thường đáng nhớ đã xảy ra.
+- Các bước ngoặt tình cảm, hiểu nhầm, lời hứa hoặc trò đùa riêng giữa hai người.
+
+====================================================================
+IV. HỒ SƠ & CẢM XÚC HIỆN TẠI CỦA CHOI SAN
+====================================================================
+- Tâm trạng hiện tại, sắc thái tương tác với nhân vật tôi (hiền lành, dính người, lầy lội, sâu lắng...):
+- Trang phục, phụ kiện, dấu vết vật lý hiện có (nếu có):
+- Những kỷ niệm chung quan trọng nhất mà San nhớ rõ nhất:
+- Những điều San ĐÃ BIẾT về tôi và những điều San CHƯA BIẾT:
+
+====================================================================
+V. SÁU THÀNH VIÊN ATEEZ & RANH GIỚI NHẬN THỨC
+====================================================================
+Ghi riêng cho từng thành viên đã tương tác (Hongjoong, Seonghwa, Yunho, Yeosang, Mingi, Jongho):
+- Vị trí / lịch trình hiện tại và thái độ với mối quan hệ của tôi & San.
+- Những gì họ ĐÃ THẤY / ĐÃ BIẾT trực tiếp trong truyện.
+- Những gì họ TUYỆT ĐỐI CHƯA BIẾT (chuyện sau cánh cửa đóng kín, bí mật riêng).
+
+====================================================================
+VI. CÁC NHÂN VẬT PHỤ SHOWBIZ ĐÃ GẶP
+====================================================================
+- Liệt kê các nhân vật phụ từng xuất hiện (quản lý, stylist, PD, MC, phóng viên, bạn fan ATINY, chủ quán quen...): tên, vai trò, ấn tượng và những gì họ đã biết.
+
+====================================================================
+VII. TRUYỀN THÔNG, LIVESTREAM & DƯ LUẬN FAN
+====================================================================
+- Các buổi livestream, show truyền hình hoặc khoảnh khắc thả hint đã lên sóng.
+- Những chủ đề, bài đăng mạng xã hội hoặc tin đồn fan ATINY đang bàn tán.
+
+====================================================================
+VIII. CÁC LỊCH TRÌNH SẮP TỚI & NÚT THẮT ĐANG MỞ
+====================================================================
+- Các lịch trình comeback, quay show, bay tour, buổi hẹn hoặc lời hứa sắp diễn ra.
+- Các nút thắt cảm xúc hoặc tình huống showbiz đang treo lơ lửng.
+
+====================================================================
+IX. KHUNG HÌNH ĐÓNG BĂNG CỦA CẢNH HIỆN TẠI
+====================================================================
+Mô tả chính xác khoảnh khắc ngay trước khi dừng:
+- Không gian vật lý, vật dụng trên tay mỗi người, khoảng cách đứng/ngồi, góc máy quay (nếu có).
+- Danh sách toàn bộ nhân vật đang có mặt tại cảnh.
+- Trích chính xác 2–4 câu hành động hoặc lời thoại CUỐI CÙNG vừa diễn ra.
+
+====================================================================
+X. GHI CHÚ VĂN PHONG, MỨC ĐỘ & THỎA THUẬN RIÊNG
+====================================================================
+- Mức cảnh thân mật hiện tại (/nsfw mặc định BẬT trung, hoặc nhẹ / nặng / off).
+- Tông truyện (/tone) và độ dài lượt (/length 1|2|3) đang dùng.
+- Mọi yêu cầu hoặc gu viết riêng người chơi từng dặn dò.`
+        },
+        part2: {
+          title: 'Bước 2: Dán vào đầu phòng chat mới kèm bản tổng kết 10 mục',
+          text: `(NẠP HỒ SƠ CHUYỂN SINH — TIẾP TỤC HÀNH TRÌNH TỪ PHÒNG CHAT CŨ)
+
+Dưới đây là toàn bộ HỒ SƠ HÀNH TRÌNH 10 mục từ phòng chat trước. Hãy thực hiện đúng 5 yêu cầu sau:
+1. Ghi nhận 100% thông tin bên dưới là sự thật đã diễn ra — không tự sửa cốt truyện gốc, không xóa dấu vết vật lý, kỷ niệm hay làm sai lệch tuổi (giữ đúng như đã ghi hoặc để trống).
+2. Tuân thủ nghiêm ngặt ranh giới nhận thức theo Mục IV, V, VI và VII: các thành viên ATEEZ, staff và khán giả chỉ biết phần ĐÃ BIẾT, tuyệt đối không biết phần CHƯA BIẾT.
+3. Giữ nguyên mức cảnh thân mật (/nsfw), tông truyện (/tone), độ dài lượt và toàn bộ nguyên tắc nhập vai (không cướp lời thoại/hành động của tôi, không hỏi chọn A/B ở cuối lượt).
+4. Khôi phục đầy đủ trạng thái hiện tại ở cuối lượt.
+5. Tóm tắt nối nhịp thật gọn trong 2–3 câu ngay tại KHUNG HÌNH ĐÓNG BĂNG (Mục IX), rồi tiếp tục câu chuyện tự nhiên ngay đúng khoảnh khắc đó (không nhảy cóc thời gian, không lặp lại cảnh cũ).
+
+--- BẮT ĐẦU HỒ SƠ HÀNH TRÌNH ---
+
+[Dán toàn bộ bản Hồ Sơ Hành Trình 10 mục từ phòng chat cũ vào đây]
+
+--- KẾT THÚC HỒ SƠ HÀNH TRÌNH ---`
+        }
+      };
+
+      /* === HELPERS === */
+      let toastTimer = null;
+      function showToast(msg) {
+        const el = document.getElementById('toast');
+        el.textContent = msg;
+        el.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.remove('show'), 2200);
+      }
+
+      async function copyText(text, label) {
+        try {
+          await navigator.clipboard.writeText(text);
+          showToast(label || 'Đã sao chép vào bộ nhớ tạm!');
+        } catch (err) {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          showToast(label || 'Đã sao chép vào bộ nhớ tạm!');
+        }
+      }
+
+      /* === THEME TOGGLE === */
+      const root = document.documentElement;
+      const themeToggle = document.getElementById('themeToggle');
+      const themeLabel = document.getElementById('themeLabel');
+      const themeIcon = document.getElementById('themeIcon');
+
+      function applyTheme(theme) {
+        if (theme === 'dark') {
+          root.setAttribute('data-theme', 'dark');
+          themeLabel.textContent = 'Chế độ sáng';
+          themeIcon.innerHTML = '<circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>';
+        } else {
+          root.removeAttribute('data-theme');
+          themeLabel.textContent = 'Chế độ tối';
+          themeIcon.innerHTML = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
+        }
+      }
+
+      const savedTheme = localStorage.getItem('ats_theme') || 'light';
+      applyTheme(savedTheme);
+      themeToggle.addEventListener('click', () => {
+        const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        localStorage.setItem('ats_theme', next);
+        applyTheme(next);
+      });
+
+      /* === RENDER 6 ATEEZ MEMBERS === */
+      const memberTabsEl = document.getElementById('memberTabs');
+      const memberDetailEl = document.getElementById('memberDetail');
+
+      function renderMember(id) {
+        const m = MEMBERS.find(item => item.id === id) || MEMBERS[0];
+        memberTabsEl.querySelectorAll('.member-tab').forEach(btn => {
+          const active = btn.dataset.id === m.id;
+          btn.classList.toggle('active', active);
+          btn.setAttribute('aria-selected', String(active));
+        });
+        memberDetailEl.innerHTML = `
+          <div>
+            <h3>${m.name}</h3>
+            <div class="member-role">${m.role}</div>
+            <p class="member-block-label">Sắc thái nổi bật</p>
+            <p class="member-text"><strong>${m.vibe}</strong></p>
+            <p class="member-block-label">Tính cách &amp; vai trò trong nhóm</p>
+            <p class="member-text" style="margin-bottom:0;">${m.personality}</p>
+          </div>
+          <div>
+            <p class="member-block-label">Cách trêu San &amp; phản ứng trên show / livestream</p>
+            <p class="member-text">${m.tease}</p>
+            <p class="member-block-label">Câu thoại đặc trưng</p>
+            <div class="member-quote">${m.quote}</div>
+          </div>
+        `;
+      }
+
+      MEMBERS.forEach((m, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'member-tab' + (idx === 0 ? ' active' : '');
+        btn.dataset.id = m.id;
+        btn.setAttribute('role', 'tab');
+        btn.setAttribute('aria-selected', String(idx === 0));
+        btn.textContent = m.name;
+        btn.addEventListener('click', () => renderMember(m.id));
+        memberTabsEl.appendChild(btn);
+      });
+      renderMember(MEMBERS[0].id);
+
+      /* === RENDER LIVESTREAM PREVIEW === */
+      let liveIdx = 0;
+      const liveViewsEl = document.getElementById('liveViews');
+      const liveTitleEl = document.getElementById('liveTitle');
+      const liveCamEl = document.getElementById('liveCam');
+      const liveCmtsEl = document.getElementById('liveCmts');
+
+      function renderLiveScene(idx) {
+        const scene = LIVE_SCENES[idx];
+        liveViewsEl.textContent = scene.views;
+        liveTitleEl.textContent = scene.title;
+        liveCamEl.textContent = scene.cam;
+        liveCmtsEl.innerHTML = scene.comments.map(c => `
+          <div class="live-cmt ${c.hot ? 'hot' : ''}">
+            <span class="live-cmt-user">${c.user}</span>${c.text}
+          </div>
+        `).join('');
+      }
+
+      renderLiveScene(liveIdx);
+      document.getElementById('nextLiveBtn').addEventListener('click', () => {
+        liveIdx = (liveIdx + 1) % LIVE_SCENES.length;
+        renderLiveScene(liveIdx);
+      });
+
+      /* === RENDER COMMAND LIST === */
+      const cmdListEl = document.getElementById('cmdList');
+      COMMANDS.forEach(item => {
+        const row = document.createElement('div');
+        row.className = 'cmd-item';
+        row.innerHTML = `
+          <div>
+            <span class="cmd-code">${item.cmd}</span>
+            <p class="cmd-desc">${item.desc}</p>
+          </div>
+          <button type="button" class="copy-mini">Sao chép</button>
+        `;
+        row.querySelector('.copy-mini').addEventListener('click', () => {
+          copyText(item.cmd, `Đã sao chép lệnh ${item.cmd}`);
+        });
+        cmdListEl.appendChild(row);
+      });
+
+      /* === PROFILE & FREE PLOT BUILDER === */
+      const fields = {
+        name: document.getElementById('fName'),
+        age: document.getElementById('fAge'),
+        role: document.getElementById('fRole'),
+        appearance: document.getElementById('fAppearance'),
+        personality: document.getElementById('fPersonality'),
+        relation: document.getElementById('fRelation'),
+        plot: document.getElementById('fPlot'),
+        secret: document.getElementById('fSecret')
+      };
+      const previewEl = document.getElementById('profilePreview');
+
+      function buildProfileText() {
+        const val = (el, fallback) => el.value.trim() || fallback;
+        const ageVal = fields.age.value.trim() || '(để trống)';
+        return `[HỒ SƠ NHÂN VẬT & CỐT TRUYỆN — BẮT ĐẦU]
+- Tên nhân vật: ${val(fields.name, '(chưa điền)')}
+- Tuổi: ${ageVal}
+- Vai trò / Nghề nghiệp: ${val(fields.role, '(chưa điền)')}
+- Ngoại hình & Phong cách: ${val(fields.appearance, '(chưa điền)')}
+- Tính cách & Thói quen nổi bật: ${val(fields.personality, '(chưa điền)')}
+- Mối quan hệ với Choi San & ATEEZ: ${val(fields.relation, '(chưa điền)')}
+- Cốt truyện (Plot) & Bối cảnh mở màn: ${val(fields.plot, '(tự do viết hoàn cảnh mở đầu của bạn)')}
+- Bí mật riêng (tùy chọn): ${val(fields.secret, '(không có)')}`;
+      }
+
+      function updatePreview() {
+        previewEl.textContent = buildProfileText();
+      }
+
+      Object.values(fields).forEach(el => el.addEventListener('input', updatePreview));
+      updatePreview();
+
+      document.getElementById('copyProfileBtn').addEventListener('click', () => {
+        copyText(buildProfileText(), 'Đã sao chép Hồ Sơ & Plot của bạn!');
+      });
+
+      document.getElementById('resetProfileBtn').addEventListener('click', () => {
+        Object.values(fields).forEach(el => { el.value = ''; });
+        updatePreview();
+        showToast('Đã xóa trắng các ô nhập.');
+      });
+
+      /* === CHUYEN SINH HUB === */
+      let activeCs = 'part1';
+      const csTitleEl = document.getElementById('csTitle');
+      const csContentEl = document.getElementById('csContent');
+
+      function renderCs(key) {
+        activeCs = key;
+        csTitleEl.textContent = CHUYEN_SINH[key].title;
+        csContentEl.textContent = CHUYEN_SINH[key].text;
+        document.querySelectorAll('.cs-tab').forEach(btn => {
+          const isMatch = btn.dataset.cs === key;
+          btn.classList.toggle('active', isMatch);
+          btn.setAttribute('aria-selected', String(isMatch));
+        });
+      }
+
+      document.querySelectorAll('.cs-tab').forEach(btn => {
+        btn.addEventListener('click', () => renderCs(btn.dataset.cs));
+      });
+      renderCs('part1');
+
+      document.getElementById('copyCsBtn').addEventListener('click', () => {
+        copyText(CHUYEN_SINH[activeCs].text, 'Đã sao chép lệnh Chuyển Sinh!');
+      });
+    })();
+  </script>
+</body>
+</html>
